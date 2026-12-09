@@ -73,7 +73,6 @@ app.MapPut("/{dir}", async (IFormFile file, [FromRoute] string dir, [FromHeader]
     await fs.FlushAsync();
     return Results.Ok();
 })
-.WithOpenApi()
 .DisableAntiforgery();
 
 app.Run();
